@@ -1,2 +1,3 @@
 # Parking-Mangement-System
 A Parking Management System developed in C that simulates vehicle entry, exit, and parking slot allocation using arrays. Built as a first-year project to strengthen programming fundamentals and problem-solving skills.
+The system records a simulated (fake) time unit when a vehicle enters the parking area. It tracks how long each vehicle remains parked by comparing entry and exit times. When a vehicle is removed, the program automatically calculates the total parking duration. Based on this duration, a parking fee is computed and displayed. This project demonstrates the use of arrays, control structures, and basic time-based logic in C programming.
